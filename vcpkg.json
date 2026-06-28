@@ -1,0 +1,12 @@
+{
+  "name": "pilot-cpp-vcpkg",
+  "version": "1.0.0",
+  "description": "SCA 검증용 fixture — C/C++ + vcpkg(매니페스트 모드, lockfile-less).",
+  "dependencies": [
+    "fmt",
+    "spdlog",
+    "nlohmann-json",
+    "zlib",
+    "openssl"
+  ]
+}
